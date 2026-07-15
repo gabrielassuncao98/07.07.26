@@ -77,51 +77,115 @@
    
 // }
 
-let valor1 = 9
-let valor2 = 15
+// let valor1 = 9
+// let valor2 = 15
 
-if (valor1) {
-    valor1>valor2
-    console.log("valor 1 é menor que o valor 2");
+// if (valor1) {
+//     valor1>valor2
+//     console.log("valor 1 é menor que o valor 2");
     
-}
+// }
 
-else {
-    console.log("valor 2 é maior que o valor 1");
+// else {
+//     console.log("valor 2 é maior que o valor 1");
     
-}
- let ano = 2019
- let idade = 2026 - ano
+// }
+//  let ano = 2019
+//  let idade = 2026 - ano
 
- if (idade>16) { idade-ano
-console.log("pode votar");
+//  if (idade>16) { idade-ano
+// console.log("pode votar");
 
 
     
- } else {
-    console.log("não pode votar");
+//  } else {
+//     console.log("não pode votar");
     
- }
+//  }
 
- let senha = 867079
+//  let senha = 867079
  
- if (senha === 867079) {
-    console.log("permitido");
+//  if (senha === 867079) {
+//     console.log("permitido");
     
- } else {
-    console.log("negado");
+//  } else {
+//     console.log("negado");
     
     
- }
+//  }
  
- let quantidadesdeMacas = 10
+//  let quantidadesdeMacas = 10
  
- if (quantidadesdeMacas> 12) {
-    console.log(`a quantidades das mação foi ${quantidadesdeMacas} e o valor total é de R$ ${quantidadesdeMacas * 0.30}`);
+//  if (quantidadesdeMacas> 12) {
+//     console.log(`a quantidades das mação foi ${quantidadesdeMacas} e o valor total é de R$ ${quantidadesdeMacas * 0.30}`);
     
     
- } else { console.log(`a quantidades das mação foi ${quantidadesdeMacas} e o valor total é de R$ ${quantidadesdeMacas * 0.25}`);
+//  } else { console.log(`a quantidades das mação foi ${quantidadesdeMacas} e o valor total é de R$ ${quantidadesdeMacas * 0.25}`);
     
-    
- }
 
+// let a = 10 // number
+
+// let b = "10 " // string
+//    if (a === b) {
+//       console.log("é igual");
+      
+//    } else {
+//       console.log( "é diferente ");
+      
+//    }
+// let letra= "u"
+
+// if (letra === "a"|| letra === "e" || letra === "i" || letra === "o" || letra === "u")
+   
+//    { console.log("vogal ");
+   
+
+   
+// } else {
+//    console.log(" cosoante" );
+   
+   
+// }
+// let nota1 = 5
+// let nota2 =  6
+
+// let media = (nota1 + nota2)/2
+
+// if (media === 10) { 
+//    console.log("aprovado com distinção");
+   
+// } else if (media >= 7) {
+//    console.log("aprovado");
+   
+// }else { 
+//    console.log("reprovado");
+   
+// }
+
+// let numero1 = 4
+// let numero2 = 8 
+// let numero3= 5
+
+// if ( numero3 > numero2 && numero3 > numero1) {
+//    console.log("numero 3 maior   que todos ");
+   
+// } else if ( numero2 > numero1) {
+//    console.log( "numero 2 maior que numero 1 ");
+   
+// }
+
+// let turno = "vespertino"
+
+// if (turno=== "matutino") { 
+//    console.log( "Bom dia");
+   
+// } else if (turno==="vespertino") {
+//    console.log("Boa tarde");
+   
+// } else if (turno==="noturno") {
+//    console.log( "Boa noite");
+   
+// } else {
+//    console.log("Valor invalido");
+   
+// }
